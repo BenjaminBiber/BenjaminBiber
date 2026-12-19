@@ -1,0 +1,32 @@
+name: Hof aktualisieren
+
+# Zeichnet jede Nacht die Projektkarten (Version, Sterne) und die Erntebilanz neu.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zeichnen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Bilder neu zeichnen
+        run: |
+          pip install --quiet fonttools
+          python3 scripts/hof.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Änderungen einchecken
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Hof aktualisiert"
+          git push

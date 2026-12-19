@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <!-- Aus dem App-Symbol (EasyEntryApp-Kotlin/app/src/main/res/drawable/ic_launcher_*.xml), sichtbarer Bereich -->
+  <defs><linearGradient id="g" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3A9BB5"/><stop offset="1" stop-color="#1F7A95"/></linearGradient></defs>
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="url(#g)"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M36,57 L72,57 Q80,57 80,65 L80,79 Q80,87 72,87 L36,87 Q28,87 28,79 L28,65 Q28,57 36,57 Z M49,66 a5,5,0,1,0,10,0 a5,5,0,1,0,-10,0 Z M51.5,70 L56.5,70 L57.5,81 L50.5,81 Z"/>
+  <path fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" d="M36,59 L36,44 A18,18,0,0,1,72,44 L72,59"/>
+</svg>

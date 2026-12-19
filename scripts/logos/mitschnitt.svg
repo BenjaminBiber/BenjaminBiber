@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Mitschnitt: orange Bandspule ohne Kachel, deren Band unten nach rechts abläuft. Ab 48 px (app.ico, README). -->
+  <rect x="26" y="45" width="34" height="7" fill="#e8541c"/>
+  <circle cx="26" cy="30" r="22" fill="#e8541c"/>
+  <circle cx="26" cy="30" r="14" fill="#c4410f"/>
+  <circle cx="26" cy="30" r="11.5" fill="#fff"/>
+  <circle cx="26" cy="30" r="3.2" fill="#e8541c"/>
+  <g fill="#e8541c">
+    <circle cx="26" cy="22.6" r="2"/>
+    <circle cx="32.4" cy="33.7" r="2"/>
+    <circle cx="19.6" cy="33.7" r="2"/>
+  </g>
+</svg>

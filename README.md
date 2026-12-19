@@ -1,20 +1,34 @@
-# 💫 About Me:
-🔭 I’m currently working on an automated Barkeeper for better Drink dispensing<br>🌱 I’m currently learning PCB Design and Clean Code Architecture <br>💬 Ask me about: .Net, Docker and Blazor<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dunkel.svg"><img src="assets/banner-hell.svg" width="100%" alt="Benjamin Biber – Softwareentwicklung, Landwirtschaft und IT"></picture>
 
+Ich entwickle Anwendungen, vor allem mit C#, .NET und Blazor: Software für landwirtschaftliche Betriebe ebenso wie Werkzeuge für den Entwickleralltag.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=BenjaminBiber&theme=default&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=BenjaminBiber&theme=default&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BenjaminBiber&theme=default&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+### Landwirtschaft
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=BenjaminBiber&theme=default&no-frame=false&no-bg=true&margin-w=4)
+<a href="https://github.com/BenjaminBiber/4Cows#gh-light-mode-only"><img src="assets/projekte/meadow-hell.svg" width="50%" alt="Meadow: Herdenmanagement für Rinderbetriebe"></a><a href="https://github.com/BenjaminBiber/4Cows#gh-dark-mode-only"><img src="assets/projekte/meadow-dunkel.svg" width="50%" alt="Meadow: Herdenmanagement für Rinderbetriebe"></a><a href="https://github.com/BenjaminBiber/EasyEntry#gh-light-mode-only"><img src="assets/projekte/easyentry-hell.svg" width="50%" alt="EasyEntry: Torsteuerung per App auf Basis von ESP32"></a><a href="https://github.com/BenjaminBiber/EasyEntry#gh-dark-mode-only"><img src="assets/projekte/easyentry-dunkel.svg" width="50%" alt="EasyEntry: Torsteuerung per App auf Basis von ESP32"></a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=BenjaminBiber&limit=5&theme=default&combine_all_yearly_contributions=true)
+### Software und Werkzeuge
 
----
-[![](https://visitcount.itsvg.in/api?id=BenjaminBiber&icon=8&color=1)](https://visitcount.itsvg.in)
+<a href="https://github.com/BenjaminBiber/Nexus#gh-light-mode-only"><img src="assets/projekte/nexus-hell.svg" width="50%" alt="Nexus: Kanban-Board für Claude-Code-Sessions"></a><a href="https://github.com/BenjaminBiber/Nexus#gh-dark-mode-only"><img src="assets/projekte/nexus-dunkel.svg" width="50%" alt="Nexus: Kanban-Board für Claude-Code-Sessions"></a><a href="https://github.com/BenjaminBiber/Mitschnitt#gh-light-mode-only"><img src="assets/projekte/mitschnitt-hell.svg" width="50%" alt="Mitschnitt: KI-Nachrichten als persönlicher Podcast"></a><a href="https://github.com/BenjaminBiber/Mitschnitt#gh-dark-mode-only"><img src="assets/projekte/mitschnitt-dunkel.svg" width="50%" alt="Mitschnitt: KI-Nachrichten als persönlicher Podcast"></a>
 
+<a href="https://github.com/BenjaminBiber/Quitt#gh-light-mode-only"><img src="assets/projekte/quitt-hell.svg" width="50%" alt="Quitt: Offline-App für geteilte Ausgaben"></a><a href="https://github.com/BenjaminBiber/Quitt#gh-dark-mode-only"><img src="assets/projekte/quitt-dunkel.svg" width="50%" alt="Quitt: Offline-App für geteilte Ausgaben"></a><a href="https://github.com/BenjaminBiber/coffe-buddy#gh-light-mode-only"><img src="assets/projekte/coffe-buddy-hell.svg" width="50%" alt="Coffee Buddy: Pausen-Einladungen für Teams"></a><a href="https://github.com/BenjaminBiber/coffe-buddy#gh-dark-mode-only"><img src="assets/projekte/coffe-buddy-dunkel.svg" width="50%" alt="Coffee Buddy: Pausen-Einladungen für Teams"></a>
+
+Weitere Projekte: [Biber-Rechnungen](https://github.com/BenjaminBiber/Biber-Rechnungen) · [MCACC](https://github.com/BenjaminBiber/MCACC) · [CCTV-Tray](https://github.com/BenjaminBiber/CCTV-Tray) · [TierMaker](https://github.com/BenjaminBiber/TierMaker) · [DynamicInput](https://github.com/BenjaminBiber/BenjaminBiber.DynamicInput)
+
+### Aktivität
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/aktivitaet-dunkel.svg"><img src="assets/aktivitaet-hell.svg" width="100%" alt="Beiträge auf GitHub in den letzten zwölf Monaten"></picture>
+
+### Grundsätze
+
+- **Offline-fähig.** Software für den Stall muss auch ohne stabile Verbindung zuverlässig laufen.
+- **Zuverlässigkeit vor Funktionsumfang.** Ein Werkzeug, das jeden Tag funktioniert, ist mehr wert als eines mit vielen Funktionen.
+- **Kleine, regelmäßige Releases.** Gebaut, getestet und signiert über GitHub Actions.
+
+### Technologien
+
+**Sprachen:** C# · TypeScript · Kotlin<br>
+**Frameworks:** .NET · Blazor · MudBlazor · WPF · Avalonia · React · Next.js · Jetpack Compose · Tauri<br>
+**Daten und Betrieb:** Entity Framework Core · SQLite · MariaDB · SQL Server · Docker · GitHub Actions<br>
+**Hardware:** ESP32 · Arduino
+
+Kontakt: [benjaminbiber.de](https://benjaminbiber.de)
